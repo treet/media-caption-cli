@@ -1,0 +1,23 @@
+{
+  "name": "feed-post-generator",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "lint": "biome check .",
+    "check": "bun run lint && bun run knip",
+    "fix": "biome check --write .",
+    "tool:compress": "bun src/tools/compress.ts",
+    "tool:generate-metadata": "bun src/tools/generate-metadata.ts",
+    "tool:generate-image-metadata": "bun src/tools/generate-image-metadata.ts",
+    "tool:fake-response-example": "bun src/tools/fake-response-example.ts"
+  },
+  "devDependencies": {
+    "@tsconfig/bun": "^1.0.10",
+    "@types/bun": "^1.3.2",
+    "@types/node": "^24.10.0",
+    "biome": "^0.3.3",
+    "knip": "^5.69.1",
+    "typescript": "~5.9.3"
+  }
+}
